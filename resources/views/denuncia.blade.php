@@ -6,7 +6,7 @@
 <title>Canal de Denúncia | Associação Beneficente Kairós</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-```css
+
 <style>
   :root {
     --tp-ff-phenomena: 'Phenomena';
@@ -48,9 +48,10 @@
   h1 {
     font-family: var(--tp-ff-phenomena), Arial, sans-serif;
     color: var(--tp-kairos-suporte-5);
-    font-size: 42px;
+    font-size: 46px;
     font-weight: 700;
     margin: 18px 0 12px;
+    text-align: center;
   }
 
   .eyebrow-row {
@@ -85,6 +86,8 @@
     font-size: 16px;
     color: var(--tp-kairos-black);
     max-width: 620px;
+    margin: 0 auto 24px;
+    text-align: center;
   }
 
   .notice {
@@ -94,7 +97,7 @@
     color: #6b5416;
     padding: 14px 18px;
     border-radius: 10px;
-    font-size: 14.5px;
+    font-size: 15px;
   }
 
   .notice strong {
@@ -114,12 +117,12 @@
   fieldset {
     border: none;
     padding: 0;
-    margin: 0 0 30px;
+    margin: 0 0 35px;
   }
 
   legend {
     font-family: var(--tp-ff-phenomena), Arial, sans-serif;
-    font-size: 19px;
+    font-size: 20px;
     color: var(--tp-kairos-suporte-5);
     font-weight: 600;
     padding: 0;
@@ -127,7 +130,7 @@
   }
 
   .section-sub {
-    font-size: 14px;
+    font-size: 16px;
     color: var(--tp-kairos-black);
     margin: 0 0 16px;
     opacity: 0.7;
@@ -244,7 +247,7 @@
   }
 
   label.field-label {
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
     color: var(--tp-kairos-black);
     margin-bottom: 7px;
@@ -338,7 +341,7 @@
   }
 
   .cat-item span {
-    font-size: 14px;
+    font-size: 15px;
   }
 
   .other-cat-input {
@@ -367,7 +370,7 @@
     align-items: flex-start;
     gap: 10px;
     margin: 30px 0 22px;
-    font-size: 14px;
+    font-size: 15px;
     color: var(--tp-kairos-black);
     opacity: 0.75;
   }
